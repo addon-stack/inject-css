@@ -1,5 +1,15 @@
 # Changelog
 
+## 🚀 Release `@addon-core/inject-css` v0.4.5 (2026-12-07)
+
+### 📦 Dependencies
+
+* update dependencies ([fc98c7b](https://github.com/addon-stack/inject-css/commit/fc98c7bae9a964053c28ba9fc10e88808b775210))
+
+### 🙌 Contributors
+
+- [Anjey Tsibylskij](https://github.com/atldays) (@atldays) — 1 commits
+
 ## 🚀 Release `@addon-core/inject-css` v0.4.4 (2026-11-16)
 
 ### 📦 Dependencies
